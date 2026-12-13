@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for contributing to UKSFTA-AOL.
+Thank you for contributing to 12ABG-AOL.
 
 This project helps the Arma on Linux community run TeamSpeak 3 and the
 ACRE2 and TFAR plugins inside Arma's Wine prefix.
